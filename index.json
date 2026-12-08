@@ -7,7 +7,7 @@
       "id": "module_optimizer_2",
       "name": "Module Optimizer 2.0",
       "tagline": "Furniture module cleanup, naming conventions and Collada export",
-      "version": "2.0.40",
+      "version": "2.0.41",
       "type": "add-on",
       "maintainer": "Rohan Chopra",
       "license": [
@@ -17,9 +17,9 @@
       "permissions": {
         "files": "Import bundled handles, export Collada and save the .blend"
       },
-      "archive_url": "./module_optimizer_2-2.0.40.zip",
-      "archive_size": 1004731,
-      "archive_hash": "sha256:62dcfcac04369f529593e484442d65ba6b125a0c37e3430ae877b6db92f59843"
+      "archive_url": "./module_optimizer_2-2.0.41.zip",
+      "archive_size": 1004804,
+      "archive_hash": "sha256:3b29989710a4da43a5bc2538c384877169869967359012a1c2ee214942f2bf70"
     }
   ]
 }
