@@ -5,6 +5,9 @@
 # publish under "next" - build_zip.py replaces it with the version
 # number. Keep each line short; lines starting with # are ignored.
 
+2.0.41
+- Optimize Internal: the root group is now selected too, so Resizer (Depth / Width) can be used right away
+
 2.0.40
 - New Category "Wardrobe Internals": all the Wardrobe Internals add-on tools are now inside Module Optimizer 2.0 - you can remove the separate Wardrobe Internals add-on
 - Wardrobe Internals > Auto Optimize: the Internal Optimizer in one click - Optimize names every part (using STEP 1's Name), adds drawer handles and the hanger rod (name with HR), centred like Set Pivot Point
